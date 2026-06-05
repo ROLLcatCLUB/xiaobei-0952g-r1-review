@@ -1,0 +1,20 @@
+{
+  "stage_id": "0952G_R1_PROVIDER_BACKED_RUNTIME_CONTROL_DRY_RUN_SPIKE",
+  "package_name": "provider_backed_runtime_control_dry_run_0952G_R1.zip",
+  "entry_count": 13,
+  "entries": [
+    "docs/experiments/provider_backed_runtime_control_dry_run_0952G_R1/README.md",
+    "docs/experiments/provider_backed_runtime_control_dry_run_0952G_R1/provider_candidate_patch_0952G_R1.json",
+    "docs/audit/provider_backed_runtime_control_dry_run_0952G_R1_result.json",
+    "docs/audit/provider_backed_runtime_control_dry_run_0952G_R1_report.md",
+    "docs/audit/provider_backed_runtime_control_dry_run_0952G_R1_checklist.json",
+    "docs/audit/screenshots/0952G_R1_provider_candidate_patch_smoke.png",
+    "docs/audit/screenshots/0952G_R1_provider_candidate_patch_dom_evidence.json",
+    "scripts/run_provider_backed_runtime_control_dry_run_0952G_R1.py",
+    "scripts/validate_provider_backed_runtime_control_dry_run_0952G_R1.py",
+    "frontend/workbench/fixtures/provider_candidate_patch_0952G_R1.js",
+    "frontend/workbench/index.html",
+    "frontend/workbench/agent_output_to_existing_workbench_adapter_0952F_R1.js",
+    "docs/audit_packages/provider_backed_runtime_control_dry_run_0952G_R1_manifest.json"
+  ]
+}
